@@ -2,7 +2,8 @@
 
 **An interactive Python application for analysing stock-return dynamics, modelling volatility, and estimating market risk.**
 
-[**Launch the dashboard**](https://financialeconometrics-schneider-turon.streamlit.app/) · [**Source code**](https://github.com/Leo-s13/financial_econometrics)
+[**Launch the dashboard**](https://financialeconometrics-schneider.streamlit.app/) · [**Source code**](https://github.com/Leo-s13/financial_econometrics)
+<img width="1593" height="673" alt="grafik" src="https://github.com/user-attachments/assets/6fc429bc-788b-4c2b-96eb-c09029f4eda8" />
 
 ## Overview
 
